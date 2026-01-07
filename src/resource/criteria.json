@@ -1,0 +1,43 @@
+{
+  "teacher": {
+    "name": "นายอดิศักดิ์ จันทรการ",
+    "department": "แผนกเทคโนโลยีสารสนเทศ"
+  },
+  "criteria": [
+    {
+      "id": 1,
+      "title": "การเตรียมสอบ",
+      "score": null,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": 2,
+      "title": "การเรียนรู้",
+      "score": null,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": 3,
+      "title": "การสอบและประเมินผล",
+      "score": null,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": 4,
+      "title": "การช่วยเหลือผู้อื่น",
+      "score": null,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": 5,
+      "title": "การใช้เทคโนโลยีเป็นประโยชน์",
+      "score": null,
+      "pass": true,
+      "note": ""
+    }
+  ]
+}
